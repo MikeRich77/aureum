@@ -22,7 +22,6 @@ Gastos, ingresos, presupuestos y patrimonio (cripto, acciones y cuentas) en una 
 
 <p align="center">
   <img src="screenshots/01-inicio.png" width="240" alt="Inicio con la tarjeta de balance" />
-  <img src="screenshots/02-tarjeta-reverso.png" width="240" alt="Reverso de la tarjeta 3D" />
   <img src="screenshots/03-patrimonio.png" width="240" alt="Patrimonio con gráfico" />
 </p>
 <p align="center">
